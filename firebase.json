@@ -1,0 +1,24 @@
+{
+  "hosting": {
+    "public": "out",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "redirects": [
+      { "source": "/produkte", "destination": "/", "type": 301 },
+      { "source": "/produkte/", "destination": "/", "type": 301 },
+      { "source": "/contact", "destination": "/", "type": 301 },
+      { "source": "/contact/", "destination": "/", "type": 301 },
+      { "source": "/prelaunch", "destination": "/", "type": 301 },
+      { "source": "/prelaunch/", "destination": "/", "type": 301 },
+      {
+        "source": "/2026/07/07/testbeitrag",
+        "destination": "/blog/worldschooling-hubs/",
+        "type": 301
+      },
+      {
+        "source": "/2026/07/07/testbeitrag/",
+        "destination": "/blog/worldschooling-hubs/",
+        "type": 301
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+.le-download-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.le-download-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  border: none;
+  background: rgba(16, 40, 68, 0.48);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  cursor: pointer;
+}
+
+.le-download-modal-panel {
+  position: relative;
+  z-index: 1;
+  width: min(520px, 100%) !important;
+  margin: 0 !important;
+  padding: clamp(32px, 5vw, 48px) clamp(24px, 4vw, 40px) !important;
+  animation: le-download-modal-in 0.22s ease-out;
+}
+
+.le-download-modal-panel .le-p {
+  font-size: 17px !important;
+}
+
+.le-download-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease;
+}
+
+.le-download-modal-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+button.le-site-nav-cta,
+button.leblog-nav-cta {
+  border: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+@keyframes le-download-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

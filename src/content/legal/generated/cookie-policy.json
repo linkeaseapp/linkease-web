@@ -1,0 +1,445 @@
+{
+  "slug": "cookie-policy",
+  "title": "Cookie Policy",
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Cookie Policy"
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "This Cookie Policy outlines how cookies are employed when you interact with our website. Cookies generally do not gather personal information. If they do, our Privacy Policy applies."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What Purpose Do Cookies Serve?"
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Cookies are small text files saved by your browser (e.g., Internet Explorer, Safari) on your computer or mobile device. They enhance website usability and tailor content to your interests and needs by enabling our website to recognize your device and remember visit details, like preferences, settings, and usage patterns."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cookie Types We Use"
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "We use both first-party cookies (set directly by us) and third-party cookies (set by business partners). Data collected by third-party cookies is subject to their respective privacy policies."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cookies can be categorized as:"
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "\n"
+          },
+          {
+            "type": "strong",
+            "value": "Session Cookies: These link your actions within a single browsing session (e.g., remembering clicks, previous pages). They expire after the session.\n"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "\n"
+          },
+          {
+            "type": "strong",
+            "value": "Persistent Cookies: These reside on your device between sessions, preserving preferences and actions across a site (or sometimes multiple sites). They remain until their set expiration date.\n"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n\n"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Categories of Cookies Used"
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "type": "text",
+            "value": "\n"
+          },
+          {
+            "type": "strong",
+            "value": "Essential Cookies: Crucial for website functionality, enabling navigation and feature usage. These are necessary for service provision; if you object to their use, please discontinue using our website.\n"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "\n"
+          },
+          {
+            "type": "strong",
+            "value": "Performance Cookies: These analyze your interactions (areas visited, time spent, errors) to improve website performance.\n"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "\n"
+          },
+          {
+            "type": "strong",
+            "value": "Functionality Cookies: These personalize your experience by remembering previous visits and choices (username, language, region, preferences).\n"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "value": "\n"
+          },
+          {
+            "type": "strong",
+            "value": "Targeting/Advertising Cookies: These deliver relevant content and ads, and may limit ad frequency.\n"
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n\n"
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Managing Cookies"
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Most browsers automatically accept cookies. You can adjust settings to manage cookies sent to your device."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Disable Cookies in Microsoft Edge >> "
+        },
+        {
+          "type": "link",
+          "href": "https://support.microsoft.com/en-us/help/4027947/windows-delete-cookies",
+          "value": "Click here"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Disable Cookies in Internet Explorer >> "
+        },
+        {
+          "type": "link",
+          "href": "https://support.microsoft.com/en-us/help/17442/windows-internet-explorer-delete-manage-cookies",
+          "value": "Click here"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Disable Cookies in Chrome >> "
+        },
+        {
+          "type": "link",
+          "href": "https://support.google.com/chrome/answer/95647?hl=en",
+          "value": "Click here"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Disable Cookies in Safari >> "
+        },
+        {
+          "type": "link",
+          "href": "https://support.apple.com/kb/PH21411?viewlocale=en_US&locale=en_US",
+          "value": "Click here"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Disable Cookies in FireFox >> "
+        },
+        {
+          "type": "link",
+          "href": "https://support.apple.com/kb/PH21411?viewlocale=en_US&locale=en_US",
+          "value": "Click here"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Disable Cookies in Safari IOS >> "
+        },
+        {
+          "type": "link",
+          "href": "https://support.apple.com/en-gb/HT201265",
+          "value": "Click here"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Disable Cookies in Google Android >> "
+        },
+        {
+          "type": "link",
+          "href": "https://support.google.com/chrome/answer/2392971?hl=en&ref_topic=3422740",
+          "value": "Click here"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "Click here for more information on Cookies and how to manage them."
+        },
+        {
+          "type": "br"
+        },
+        {
+          "type": "text",
+          "value": "‍"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "\n"
+        },
+        {
+          "type": "strong",
+          "value": "Contact us\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "parts": [
+        {
+          "type": "text",
+          "value": "If you have any questions or concerns regarding this Cookie Policy, please contact us at mail@linkease.app"
+        }
+      ]
+    }
+  ]
+}
